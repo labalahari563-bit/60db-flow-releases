@@ -1,148 +1,84 @@
-  ---
-  📋 About
+ # 60DB Macos  Flow
 
-  60db Flow is a Windows desktop application that automatically records meetings and generates AI-powered transcriptions. It
-   captures both your microphone audio AND system audio (other participants), so you never miss any part of the
-  conversation.
+  **AI-Powered Voice Dictation & Meeting Notes — Desktop App for macOS**
 
-  ---
-  ✨ Features
-
-  ┌─────────────────────────┬─────────────────────────────────────────────────────────────────────┐
-  │         Feature         │                             Description                             │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 🎙️ Dual Audio Recording │ Captures both your microphone AND system audio (other participants) │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 🤖 AI Transcription     │ Automatic speech-to-text transcription using advanced AI            │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 📝 Meeting Notes        │ Generates summaries, key points, and action items                   │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 🔍 Auto-Detection       │ Detects active meetings from Zoom, Teams, Google Meet, etc.         │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 🎯 Global Shortcut      │ Quick access with keyboard shortcuts                                │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 💾 Local Storage        │ All recordings saved locally on your computer                       │
-  ├─────────────────────────┼─────────────────────────────────────────────────────────────────────┤
-  │ 🔒 Privacy First        │ No data sent to third parties without your consent                  │
-  └─────────────────────────┴─────────────────────────────────────────────────────────────────────┘
+  60DB Flow is a native desktop application that brings voice-to-text dictation and AI-powered meeting recording to your
+  workflow. It runs as a system tray app and works globally across all applications.
 
   ---
-  🖥️ Requirements
 
-  - OS: Windows 10 or Windows 11 (64-bit)
-  - RAM: 4GB minimum
-  - Storage: 500MB free space
-  - Microphone: Required for recording your voice
-  - Speakers/Headphones: Required for system audio capture
+  ## Features
 
-  ---
-  📥 Download
-
-  Download the latest release from the ../../releases page:
-
-  ┌───────────────────────────────┬──────────────────────┐
-  │             File              │     Description      │
-  ├───────────────────────────────┼──────────────────────┤
-  │ 60db-flow_0.1.0_x64_en-US.msi │ Windows installer    │
-  ├───────────────────────────────┼──────────────────────┤
-  │ 60db-flow-public.cer          │ Security certificate │
-  └───────────────────────────────┴──────────────────────┘
+  - **Voice Dictation** — Hold `Ctrl + Cmd` to record, release to transcribe and auto-paste into the active text field.
+  Context-aware formatting adapts to chats, emails, and code editors.
+  - **Meeting Recording** — Auto-detects active meetings on 15+ platforms (Zoom, Google Meet, Teams, Webex, Slack, Discord, and
+  more) across 6 browsers (Chrome, Safari, Arc, Brave, Edge, Firefox). Records mic + system audio and generates AI notes with
+  summaries, key points, action items, and decisions.
+  - **Custom Dictionary** — Define word replacements for accurate transcription.
+  - **Snippets** — Text expansion shortcuts for frequently used phrases.
+  - **Writing Style Preferences** — Tone, auto-capitalize, auto-punctuate, contractions, and abbreviation expansion.
+  - **Dark / Light Theme**
+  - **Auto-start at Login**
 
   ---
-  🚀 Installation
 
-  Step 1: Install Certificate
+  ## Download & Install (macOS)
 
-  This app uses a self-signed certificate. Install it once to trust the app:
+  ### Option 1 — Download the DMG
 
-  1. Download 60db-flow-public.cer
-  2. Right-click the file → Install Certificate
-  3. Select "Local Machine" → Click Next
-  4. Select "Place all certificates in the following store"
-  5. Click Browse → Select "Trusted Root Certification Authorities"
-  6. Click OK → Next → Finish
-  7. Click Yes on the security prompt
+  1. Go to the [Releases](../../releases) page.
+  2. Download the latest `60db-flow_x.x.x_x64.dmg` file.
+  3. Double-click the downloaded `.dmg` file.
+  4. Drag **60DB Flow** into the **Applications** folder.
+  5. Open **60DB Flow** from your Applications folder (or Spotlight).
 
-  Step 2: Install Application
+  ### First Launch — macOS Gatekeeper
 
-  1. Download 60db-flow_0.1.0_x64_en-US.msi
-  2. Double-click to run the installer
-  3. Follow the installation wizard
-  4. Launch 60db Flow from Start Menu
+  Since the app is not signed with an Apple Developer certificate, macOS may block the first launch. To bypass:
 
-  ---
-  🎯 How to Use
+  1. Go to **System Settings > Privacy & Security**.
+  2. Scroll down and click **"Open Anyway"** next to the security warning.
+  3. Or right-click the app > **Open** > click **Open** in the dialog.
 
-  Record a Meeting
+  ### Required Permissions
 
-  1. Open 60db Flow
-  2. Click "Start Recording" or use the global shortcut
-  3. The app captures:
-    - ✅ Your voice (microphone)
-    - ✅ Other participants (system audio)
-  4. Click "Stop Recording" when done
+  On first launch, the app will guide you through granting these permissions:
 
-  View Transcription
-
-  1. Go to "Meeting Notes" section
-  2. Click on any recording to view:
-    - Full transcript
-    - AI-generated summary
-    - Key points and action items
+  | Permission | Why It's Needed |
+  |---|---|
+  | **Microphone** | Voice dictation and meeting recording |
+  | **Accessibility** | Global hotkeys and auto-paste into other apps |
+  | **Screen Recording** | Meeting detection (reads browser tab titles) |
 
   ---
-  ⚙️ Configuration
 
-  ┌─────────────────┬───────────────────────────────────────────┐
-  │     Setting     │                Description                │
-  ├─────────────────┼───────────────────────────────────────────┤
-  │ Global Shortcut │ Set keyboard shortcut for quick recording │
-  ├─────────────────┼───────────────────────────────────────────┤
-  │ Auto-Detect     │ Enable automatic meeting detection        │
-  ├─────────────────┼───────────────────────────────────────────┤
-  │ Audio Quality   │ Choose recording quality (Standard/High)  │
-  ├─────────────────┼───────────────────────────────────────────┤
-  │ Save Location   │ Custom folder for recordings              │
-  └─────────────────┴───────────────────────────────────────────┘
+  ## Building from Source
+
+
+ 
+  ---
+  Tech Stack
+
+  ┌────────────────┬─────────────────────────────────────────────┐
+  │     Layer      │                 Technology                  │
+  ├────────────────┼─────────────────────────────────────────────┤
+  │ Frontend       │ React 19, Vite 7, Tailwind CSS 4            │
+  ├────────────────┼─────────────────────────────────────────────┤
+  │ Desktop Shell  │ Tauri 2 (Rust)                              │
+  ├────────────────┼─────────────────────────────────────────────┤
+  │ Audio Capture  │ cpal (mic), ScreenCaptureKit (system audio) │
+  ├────────────────┼─────────────────────────────────────────────┤                                                              
+  │ STT / AI Notes │ 60DB API (api.60db.ai)                      │
+  ├────────────────┼─────────────────────────────────────────────┤                                                              
+  │ Database       │ SQLite                                      │
+  ├────────────────┼─────────────────────────────────────────────┤
+  │ Auth           │ Google OAuth                                │
+  └────────────────┴─────────────────────────────────────────────┘
+
+ 
+  ---
+  License                                                                                                                       
+                  
+  All rights reserved.
 
   ---
-  🔧 Troubleshooting
-
-  "Windows protected your PC" warning
-
-  Make sure you installed the certificate (60db-flow-public.cer) following Step 1 above.
-
-  Only my voice is recorded
-
-  - Ensure speakers/headphones are connected
-  - Check Windows volume is not muted
-  - Verify the meeting audio is playing through speakers
-
-  App not detecting meetings
-
-  - Make sure the meeting app (Zoom, Teams, etc.) is running
-  - Enable "Auto-Detect" in settings
-
-  ---
-  📂 File Locations
-
-  ┌────────────┬─────────────────────────────────┐
-  │    Data    │            Location             │
-  ├────────────┼─────────────────────────────────┤
-  │ Recordings │ %APPDATA%\60db-flow\recordings\ │
-  ├────────────┼─────────────────────────────────┤
-  │ Database   │ %APPDATA%\60db-flow\            │
-  └────────────┴─────────────────────────────────┘
-
-  ---
-  🛡️ Privacy & Security
-
-  - All recordings are stored locally on your computer
-  - Audio is sent to AI services only for transcription (when you request it)
-  - No data is collected or shared without your explicit action
-  - Your meeting content remains private
-
-  ---
-  📝 License
-
-  For internal use.
